@@ -1,3 +1,7 @@
+New Feature: Student Search
+
+Existing Feature: Student Registration
+
+Version 3.0
+
 Student Management System
-Version 2.0
-New Feature: Student Registration
